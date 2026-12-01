@@ -103,6 +103,13 @@ h1 {
   --button-border: 1px solid var(--rt-steel);
 }
 
+/* LinkedIn */
+.button-linkedin {
+  --button-text: #ffffff;
+  --button-background: #0A66C2;
+  --button-border: none;
+}
+
 /* Outline (contact) */
 .button-outline {
   --button-text: var(--rt-white);
