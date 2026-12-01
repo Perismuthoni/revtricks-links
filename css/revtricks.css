@@ -1,0 +1,146 @@
+/*
+ * RevTricks overrides for LittleLink
+ * Brand: Midnight Navy #111B26, Burnt Orange #E07B2A, Silver #C9CCD1, Amber #F2A81D
+ */
+
+:root {
+  --rt-navy: #111B26;
+  --rt-navy-2: #1B2836;
+  --rt-orange: #E07B2A;
+  --rt-orange-hover: #F08C3B;
+  --rt-silver: #C9CCD1;
+  --rt-steel: #8A8F99;
+  --rt-amber: #F2A81D;
+  --rt-white: #FFFFFF;
+}
+
+/* Page */
+:root.theme-dark body,
+body {
+  background-color: var(--rt-navy);
+  background-image: radial-gradient(ellipse at top, #1E2E40 0%, var(--rt-navy) 60%);
+  background-attachment: fixed;
+  color: var(--rt-white);
+  min-height: 100vh;
+}
+
+:root.theme-dark :focus-visible {
+  outline: 3px solid var(--rt-amber);
+  outline-offset: 3px;
+}
+
+/* Logo sits on white, so give it a white disc and an orange ring */
+.logo {
+  background: var(--rt-white);
+  border: 4px solid var(--rt-orange);
+  padding: 6px;
+  box-sizing: border-box;
+  object-fit: contain;
+}
+
+/* Headings */
+h1 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--rt-white);
+}
+
+.kicker {
+  margin: 0.25rem 0 var(--spacing-m) 0 !important;
+  font-size: 0.85rem !important;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--rt-orange);
+}
+
+.tagline {
+  color: var(--rt-silver);
+  max-width: 26rem;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Buttons */
+.button-stack .button {
+  border-radius: 0.75rem;
+  transition: transform 120ms ease, filter 120ms ease, background-color 120ms ease;
+}
+
+.button-stack .button:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-stack .button { transition: none; }
+  .button-stack .button:hover { transform: none; }
+}
+
+/* Instagram (brand gradient, kept recognisable) */
+.button-instagram {
+  --button-text: #ffffff;
+  background-image: linear-gradient(-135deg, #1400c8, #b900b4, #f50000);
+}
+
+/* RevTricks primary: orange with navy text (AA contrast) */
+.button-rt {
+  --button-text: var(--rt-navy);
+  --button-background: var(--rt-orange);
+  --button-border: none;
+}
+.button-rt:hover {
+  background-color: var(--rt-orange-hover);
+}
+.button-rt .icon {
+  filter: brightness(0); /* white icon -> dark, to match navy text */
+}
+
+/* TikTok */
+.button-tiktok {
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid var(--rt-steel);
+}
+
+/* Outline (contact) */
+.button-outline {
+  --button-text: var(--rt-white);
+  --button-background: transparent;
+  --button-border: 2px solid var(--rt-silver);
+}
+.button-outline:hover {
+  background-color: var(--rt-navy-2);
+}
+
+/* Beta badge */
+.badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  background: var(--rt-navy);
+  color: var(--rt-amber);
+}
+
+/* Footer */
+footer {
+  color: var(--rt-steel);
+  font-size: 0.85rem !important;
+  line-height: 1.8;
+}
+footer a,
+:root.theme-dark footer a:not(.button) {
+  color: var(--rt-silver);
+}
+footer a:hover,
+:root.theme-dark footer a:not(.button):hover {
+  color: var(--rt-orange);
+}
+.credit {
+  font-size: 0.75rem;
+}
